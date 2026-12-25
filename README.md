@@ -43,3 +43,5 @@ export function decodeAnswers(hash, count = 100) {
 ## License
 
 MIT
+
+- [Compact Bitmask Schema for 100-Item Fandom Quizzes](https://fenglq02.github.io/zero-server-quiz-rooms/ao3-fandom-checklist-schema.html) — URL-fragment Base64 encoding, schema versioning, and privacy tradeoffs.
